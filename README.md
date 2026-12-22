@@ -1,8 +1,21 @@
 # Ren Tape
 
+[Download Ren Tape](https://github.com/javelinmaxx/J-SONIC-RenTape/releases/latest) · [Suite](https://github.com/javelinmaxx/J-SONIC-Processor-Suite) · [Build guide](https://github.com/javelinmaxx/J-SONIC-Processor-Suite/blob/master/docs/BUILDING.md)
+
+Build this project in the suite at `projects/RenTape`. The parent checkout provides
+JUCE, shared DSP and UI components, and plugin versions. Run build commands from
+the suite root.
+
+```sh
+git clone --recurse-submodules --shallow-submodules --depth 1 https://github.com/javelinmaxx/J-SONIC-Processor-Suite.git
+cd J-SONIC-Processor-Suite
+cmake -S projects/RenTape -B build/RenTape -DCMAKE_BUILD_TYPE=Release
+cmake --build build/RenTape --config Release --target RenTape_VST3
+```
+
 Ren Tape combines oversampled magnetic saturation with tape transport and playback coloring. It shares Core Drive, DC Bias, Response, Mix and Output parameter definitions with Ren Transformer. Each instance stores its own settings.
 
-![Ren Tape editor](../../docs/ui-refresh/RenTape.png)
+![Ren Tape editor](https://raw.githubusercontent.com/javelinmaxx/J-SONIC-Processor-Suite/master/docs/ui-refresh/RenTape.png)
 
 ## Record
 
